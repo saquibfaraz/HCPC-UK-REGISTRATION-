@@ -15,5 +15,10 @@ Information only - not immigration or legal advice. Confirm current rules on hcp
 - [08 Operating Department Practitioner](HCPC_08_Operating_Department_Practitioner_India.pdf)
 - [12 Podiatrist](HCPC_12_Podiatrist_India.pdf)
 - [15 Arts Therapist](HCPC_15_Arts_Therapist_India.pdf)
+- [Physiotherapist](HCPC_Physiotherapist_India.pdf)
+- [Speech and Language Therapist](HCPC_Speech_and_Language_Therapist_India.pdf)
+- [Prosthetist / Orthotist](HCPC_Prosthetist_Orthotist_India.pdf)
 
 More profession guides will be added here.
+
+Published by Midlumes Consultancy Services Limited (Company No. 16676743, registered in England and Wales). Fees last checked 14 December 2026; HCPC has consulted on fee rises from April 2027, so check hcpc-uk.org before you pay.
