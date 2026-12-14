@@ -18,7 +18,11 @@ Information only - not immigration or legal advice. Confirm current rules on hcp
 - [Physiotherapist](HCPC_Physiotherapist_India.pdf)
 - [Speech and Language Therapist](HCPC_Speech_and_Language_Therapist_India.pdf)
 - [Prosthetist / Orthotist](HCPC_Prosthetist_Orthotist_India.pdf)
+- [Clinical Scientist](HCPC_Clinical_Scientist_India.pdf)
+- [Hearing Aid Dispenser](HCPC_Hearing_Aid_Dispenser_India.pdf)
+- [Orthoptist](HCPC_Orthoptist_India.pdf)
+- [Practitioner Psychologist](HCPC_Practitioner_Psychologist_India.pdf)
 
-More profession guides will be added here.
+All 15 HCPC profession guides are now included.
 
 Published by Midlumes Consultancy Services Limited (Company No. 16676743, registered in England and Wales). Fees last checked 14 December 2026; HCPC has consulted on fee rises from April 2027, so check hcpc-uk.org before you pay.
